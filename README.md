@@ -511,6 +511,8 @@ This repo also select paper about visual generation (image generation/video gene
 
 (08 May 2026) GazeVLM: Active Vision via Internal Attention Control for Multimodal Reasoning [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2605.07817)
 
+(07 May 2026) LensVLM: Selective Context Expansion for Compressed Visual Representation of Text [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2605.07019)
+
 (04 May 2026) Enhancing Multimodal In-Context Learning via Inductive-Deductive Reasoning [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2605.02378)
 
 (03 May 2026) Chart-FR1: Visual Focus-Driven Fine-Grained Reasoning on Dense Charts [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2605.01882)
