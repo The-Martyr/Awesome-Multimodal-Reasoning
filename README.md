@@ -97,6 +97,8 @@ This repo also select paper about visual generation (image generation/video gene
 
 ### Image Reasoning
 
+(24 Nov 2026) ViRA: Toward Ultra-High-Resolution Visual Agents via Cross-Input Relative Policy Optimization [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2611.21605) [![GitHub](https://img.shields.io/badge/Code-GitHub-181717.svg?logo=github)](https://github.com/huawei-lin/ViRA)
+
 (14 Sep 2026) Reasoning with Image Generation [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2609.16409)
 
 (09 Sep 2026) On-Policy Distillation for Vision-Language Model Adaptation, an Effective Paradigm on Low-Quality Multimodal Data [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2609.10321)
@@ -2131,6 +2133,8 @@ This repo also select paper about visual generation (image generation/video gene
 
 
 ### Bench/Dataset
+
+(24 Nov 2026) ViRA: Toward Ultra-High-Resolution Visual Agents via Cross-Input Relative Policy Optimization [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2611.21605) [![GitHub](https://img.shields.io/badge/Code-GitHub-181717.svg?logo=github)](https://github.com/huawei-lin/ViRA)
 
 (06 Sep 2026) NormViz: A Benchmark and Framework for Grounding Multimodal Reasoning in Global Cultures [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2609.06831)
 
