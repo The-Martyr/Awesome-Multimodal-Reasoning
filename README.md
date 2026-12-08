@@ -1408,6 +1408,8 @@ This repo also select paper about visual generation (image generation/video gene
 
 (12 Nov 2025) History-Aware Reasoning for GUI Agents [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2511.09127v1)
 
+(04 Nov 2025) Agent-Omni: Test-Time Multimodal Reasoning via Model Coordination for Understanding Anything [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2511.02834) [![GitHub](https://img.shields.io/badge/Code-GitHub-181717.svg?logo=github)](https://github.com/huawei-lin/Agent-Omni)
+
 (31 Oct 2025) GUI-Rise: Structured Reasoning and History Summarization for GUI Navigation [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2510.27210v1)
 
 (2 Dec 2024) Enhancing Video-LLM Reasoning via Agent-of-Thoughts Distillation [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2412.01694v2)
