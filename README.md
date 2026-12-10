@@ -2035,6 +2035,8 @@ This repo also select paper about visual generation (image generation/video gene
 
 (11 Jun 2026) Efficient Reinforcement for Visual-Textual Thinking with Discrete Diffusion Model [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2606.14792)
 
+(04 Jun 2026) Where, What, Why, and Importance: Structured Defect Grounding for Text-to-Image Feedback [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2606.06113)
+
 (01 Jun 2026) Adversarial Style Optimization: Enhancing VLM Jailbreaks by GRPO-based Stylistic Triggers Optimization [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2607.21619)
 
 (19 May 2026) Inference-Time Scaling in Diffusion Models through Iterative Partial Refinement [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2605.19317)
