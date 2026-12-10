@@ -99,6 +99,8 @@ This repo also select paper about visual generation (image generation/video gene
 
 (24 Nov 2026) ViRA: Toward Ultra-High-Resolution Visual Agents via Cross-Input Relative Policy Optimization [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2611.21605) [![GitHub](https://img.shields.io/badge/Code-GitHub-181717.svg?logo=github)](https://github.com/huawei-lin/ViRA)
 
+(08 Nov 2026) Spatial Harness: Grounding Spatial Reasoning in Executable World States with Physics Engines [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2611.11344) [![GitHub](https://img.shields.io/badge/Code-GitHub-181717.svg?logo=github)](https://github.com/tmlr-group/Spatial-Harness)
+
 (14 Sep 2026) Reasoning with Image Generation [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2609.16409)
 
 (09 Sep 2026) On-Policy Distillation for Vision-Language Model Adaptation, an Effective Paradigm on Low-Quality Multimodal Data [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2609.10321)
