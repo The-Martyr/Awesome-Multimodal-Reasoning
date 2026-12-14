@@ -1560,6 +1560,8 @@ This repo also select paper about visual generation (image generation/video gene
 
 (03 Sep 2026) Unfold The World: Factorize 4D Properties in Reinforcing Spatial Reasoning [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2609.03729)
 
+(02 Sep 2026) ShallowStream: Index Shallow then Answer Deep for Streaming Video Understanding [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2609.02780) [![Code](https://img.shields.io/badge/Code-GitHub-blue)](https://github.com/CURRENTF/ShallowStream)
+
 (01 Sep 2026) Dyn-3D: Unveiling and Resolving Ego-Motion Ambiguity in Vision-Language Models [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2609.01059)
 
 (01 Sep 2026) TempCloze: Can Video-LLMs Identify the Missing Middle? [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2609.01515)
