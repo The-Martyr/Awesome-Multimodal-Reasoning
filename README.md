@@ -1764,6 +1764,8 @@ This repo also select paper about visual generation (image generation/video gene
 
 (13 Apr 2026) Script-a-Video: Deep Structured Audio-visual Captions via Factorized Streams and Relational Grounding [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2604.11244v2)
 
+(06 Apr 2026) Watch Before You Answer: Learning from Visually Grounded Post-Training [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2604.05117)
+
 (01 Apr 2026) Decompose, Look, and Reason: Reinforced Latent Reasoning for VLMs [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2604.07518)
 
 (28 Mar 2026) Incentivizing Temporal-Awareness in Egocentric Video Understanding Models [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2603.27184v1)
