@@ -145,6 +145,8 @@ This repo also select paper about visual generation (image generation/video gene
 
 (03 Sep 2026) GraFT: A Training-Free Framework for Spatial Reasoning in Multimodal Large Language Models via 3D Scene Graphs [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2609.03892)
 
+(02 Sep 2026) Tail-Likelihood Reinforcement Learning [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2609.02987) [![GitHub](https://img.shields.io/badge/Code-GitHub-181717.svg?logo=github)](https://github.com/Zanette-Labs/TailRL)
+
 (02 Sep 2026) CA-OPD: Confidence-Aware On-Policy Distillation for Structured Visual Prediction [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2609.02401)
 
 (02 Sep 2026) Test-Time Logit Prompting for Source-Free Missing Modality Adaptation [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2609.02039)
